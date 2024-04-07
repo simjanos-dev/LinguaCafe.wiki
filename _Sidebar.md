@@ -1,1 +1,1 @@
-[Background](./../../manual/background.md)
+[Background](./../../README.md)
