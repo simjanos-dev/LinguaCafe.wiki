@@ -1,1 +1,1 @@
-[Background](https://github.com/simjanos-dev/LinguaCafe/blob/dev/manual/background.md)
+[Background](./../../manual/background.md)
