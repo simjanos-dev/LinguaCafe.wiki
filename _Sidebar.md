@@ -1,1 +1,5 @@
 [Home](./1.Home.md)
+[Setup](./2.Setup.md)
+[Usage and features](./3. Usage and features.md)
+[Miscellaneous](./4. Miscellaneous.md)
+[FAQ](./5. FAQ.md)
